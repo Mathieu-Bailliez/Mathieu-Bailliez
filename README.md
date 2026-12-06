@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Mathieu-Bailliez)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Mathieu-Bailliez&timezone=Europe/Paris)](https://git.io/streak-stats)
 
 <!--
 **Mathieu-Bailliez/Mathieu-Bailliez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
